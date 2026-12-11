@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>French accents and special characters - Free cheat sheet by FrenchVibes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #F3E8FF 0%, #E9D5FF 50%, #FAF5FF 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .infographic {
+            width: 1080px;
+            min-height: 1520px;
+            background: linear-gradient(180deg, #FEFBFF 0%, #FAF5FF 100%);
+            padding: 60px 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            box-shadow: 0 8px 32px rgba(139, 92, 246, 0.15);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 52px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .header-icon {
+            font-size: 52px;
+        }
+
+        .header p {
+            font-size: 20px;
+            color: #6B7280;
+            font-weight: 500;
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .table-section {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .table-section h3 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        th {
+            background: #F3F4F6;
+            padding: 16px 20px;
+            text-align: left;
+            font-weight: 700;
+            color: #1F2937;
+            font-size: 15px;
+        }
+
+        th:first-child {
+            border-top-left-radius: 8px;
+        }
+
+        th:last-child {
+            border-top-right-radius: 8px;
+        }
+
+        td {
+            padding: 16px 20px;
+            font-size: 15px;
+            color: #4B5563;
+            border-bottom: 1px solid #E5E7EB;
+        }
+
+        tr:nth-child(even) td {
+            background: #F9FAFB;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .table-note {
+            margin-top: 16px;
+            font-size: 14px;
+            color: #6B7280;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .usage-blocks {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .usage-block {
+            padding: 24px 28px;
+            border-radius: 14px;
+            background: #EFF6FF;
+            border-left: 5px solid #3B82F6;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+        }
+
+        .usage-block h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 10px;
+        }
+
+        .usage-block p {
+            font-size: 16px;
+            color: #4B5563;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .usage-block .example {
+            font-style: italic;
+            color: #6B7280;
+            font-size: 15px;
+        }
+
+        .usage-note {
+            margin-top: 16px;
+            font-size: 15px;
+            color: #6B7280;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .key-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .key-point {
+            padding: 24px;
+            border-radius: 14px;
+            background: white;
+            border: 2px solid #3B82F6;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .key-point h4 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 12px;
+        }
+
+        .key-point p {
+            font-size: 15px;
+            color: #4B5563;
+            line-height: 1.6;
+        }
+
+        .tip-section {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* Mnemonic cards - no hover effects */
+        .mnemonic-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 16px;
+        }
+
+        .mnemonic-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px 16px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+        }
+
+        .mnemonic-card.circonflexe {
+            border-color: #8B5CF6;
+            background: linear-gradient(180deg, #F5F3FF 0%, white 100%);
+        }
+
+        .mnemonic-card.aigu {
+            border-color: #10B981;
+            background: linear-gradient(180deg, #ECFDF5 0%, white 100%);
+        }
+
+        .mnemonic-card.grave {
+            border-color: #F59E0B;
+            background: linear-gradient(180deg, #FFFBEB 0%, white 100%);
+        }
+
+        .mnemonic-card.trema {
+            border-color: #3B82F6;
+            background: linear-gradient(180deg, #EFF6FF 0%, white 100%);
+        }
+
+        .mnemonic-card.cedille {
+            border-color: #EC4899;
+            background: linear-gradient(180deg, #FDF2F8 0%, white 100%);
+        }
+
+        .mnemonic-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .mnemonic-accent {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .mnemonic-card.circonflexe .mnemonic-accent { color: #8B5CF6; }
+        .mnemonic-card.aigu .mnemonic-accent { color: #10B981; }
+        .mnemonic-card.grave .mnemonic-accent { color: #F59E0B; }
+        .mnemonic-card.trema .mnemonic-accent { color: #3B82F6; }
+        .mnemonic-card.cedille .mnemonic-accent { color: #EC4899; }
+
+        .mnemonic-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .mnemonic-visual {
+            font-size: 13px;
+            color: #6B7280;
+            font-weight: 600;
+            margin-bottom: 8px;
+            padding: 6px 10px;
+            background: #F3F4F6;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .mnemonic-rule {
+            font-size: 13px;
+            color: #4B5563;
+            line-height: 1.5;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #DDD6FE 0%, #E9D5FF 100%);
+            padding: 28px 32px;
+            border-radius: 16px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #8B5CF6;
+        }
+
+        .tip-box h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tip-box p {
+            font-size: 16px;
+            color: #4B5563;
+            line-height: 1.7;
+        }
+
+        .grammar-tips {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .grammar-tip {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .grammar-tip-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .grammar-tip-vs {
+            font-size: 22px;
+            font-weight: 800;
+            color: #8B5CF6;
+        }
+
+        .grammar-tip p {
+            font-size: 14px;
+            color: #4B5563;
+            line-height: 1.6;
+        }
+
+        .grammar-tip .example-sentence {
+            margin-top: 10px;
+            padding: 10px 14px;
+            background: #F9FAFB;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1F2937;
+            font-style: italic;
+        }
+
+        .grammar-tip .example-sentence strong {
+            color: #8B5CF6;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .step {
+            position: relative;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .step::after {
+            content: '→';
+            position: absolute;
+            top: 50%;
+            right: -18px;
+            transform: translateY(-50%);
+            font-size: 20px;
+            color: #8B5CF6;
+            font-weight: bold;
+        }
+
+        .step:last-child::after {
+            display: none;
+        }
+
+        .step-num {
+            font-size: 28px;
+            font-weight: 800;
+            color: #8B5CF6;
+            margin-bottom: 8px;
+        }
+
+        .step-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 6px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: #6B7280;
+            line-height: 1.5;
+        }
+
+        .error-box {
+            background: #FEF3C7;
+            padding: 20px 24px;
+            border-radius: 12px;
+            border-left: 4px solid #F59E0B;
+            font-size: 15px;
+            color: #78350F;
+            line-height: 1.6;
+        }
+
+        .footer {
+            text-align: right;
+            margin-top: auto;
+            padding-top: 20px;
+        }
+
+        .footer-badge {
+            display: inline-block;
+            background: #1E40AF;
+            color: white;
+            padding: 10px 24px;
+            border-radius: 24px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+    
+        /* ---------- Dark mode for Notion embeds ---------- */
+        .footer-cta { margin-top: 12px; font-size: 15px; color: #6B7280; }
+        .footer-cta a { color: #7C3AED; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+        @media (prefers-color-scheme: dark) {
+            body { background: #191919 !important; }
+            .infographic { background: #202020 !important; box-shadow: none !important; }
+            .header h1, .section-title, .table-section h3, .usage-block h3,
+            .key-point h4, .tip-box h3, .mnemonic-name, .step-title,
+            .grammar-tip-vs, .grammar-tip strong { color: #FFFFFF !important; }
+            .header p, .table-note, .usage-note, .step-desc, .mnemonic-rule,
+            .mnemonic-visual, .usage-block .example, .footer-cta { color: rgba(255,255,255,.65) !important; }
+            .table-section, .key-point, .step, .grammar-tip { background: #262626 !important; border-color: rgba(255,255,255,.20) !important; }
+            .mnemonic-card, .mnemonic-card.circonflexe, .mnemonic-card.aigu,
+            .mnemonic-card.grave, .mnemonic-card.trema, .mnemonic-card.cedille { background: #262626 !important; }
+            .mnemonic-visual { background: rgba(255,255,255,.08) !important; }
+            th { background: #383836 !important; color: #FFFFFF !important; }
+            td { color: rgba(255,255,255,.80) !important; border-bottom-color: rgba(255,255,255,.12) !important; }
+            tr:nth-child(even) td { background: rgba(255,255,255,.04) !important; }
+            td strong, .key-point p, .usage-block p, .tip-box p, .grammar-tip p,
+            .example-sentence { color: rgba(255,255,255,.85) !important; }
+            .usage-block { background: rgba(94,159,232,.14) !important; }
+            .tip-box { background: rgba(124,58,237,.20) !important; }
+            .example-sentence { background: rgba(255,255,255,.06) !important; }
+            .error-box { background: rgba(245,158,11,.16) !important; color: rgba(255,255,255,.85) !important; }
+            .error-box strong { color: #FFFFFF !important; }
+            .footer-badge { background: rgba(255,255,255,.08) !important; color: rgba(255,255,255,.75) !important; }
+            .footer-cta a { color: #C4B5FD !important; }
+        }
+</style>
+</head>
+<body>
+    <div class="infographic">
+        <!-- Header -->
+        <div class="header">
+            <h1><span class="header-icon">📋</span>French accents and special characters</h1>
+            <p>Understand é, è, ê, ë and ç once and for all</p>
+        </div>
+
+        <!-- Table Section -->
+        <div class="table-section">
+            <h3>Overview</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Form</th>
+                        <th>What it does</th>
+                        <th>Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Accent aigu (é)</strong></td>
+                        <td>Only on the letter E. It marks the closed [e] sound</td>
+                        <td>"café", "liberté", "préféré"</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Accent grave (è, à, ù)</strong></td>
+                        <td>On E it opens the sound to [ɛ]. On A and U it separates look-alike words</td>
+                        <td>"père", "où", "là"</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Accent circonflexe (â, ê, î, ô, û)</strong></td>
+                        <td>Often the ghost of an old S, sometimes a longer vowel</td>
+                        <td>"hôtel", "être", "île"</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tréma (ë, ï, ü)</strong></td>
+                        <td>The two vowels are pronounced separately, not as one sound</td>
+                        <td>"naïf", "Noël", "aigüe"</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cédille (ç)</strong></td>
+                        <td>Keeps the soft [s] sound when C is followed by A, O or U</td>
+                        <td>"français", "leçon", "reçu"</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="table-note">French accents are not decoration. They change the sound of a word, and sometimes its meaning.</p>
+        </div>
+
+        <!-- Usage Section -->
+        <div>
+            <div class="section-title">
+                <span>⚡</span>
+                Why it matters
+            </div>
+            <div class="usage-blocks">
+                <div class="usage-block">
+                    <h3>Pronunciation</h3>
+                    <p>Accents change the vowel sound, so they change the way you speak</p>
+                    <p class="example">"élève" [e-lɛv] vs "enlève" [ɑ̃-lɛv]</p>
+                </div>
+                <div class="usage-block">
+                    <h3>Meaning</h3>
+                    <p>Some accents separate words that sound the same but do a different job</p>
+                    <p class="example">"du" (article) vs "dû" (past participle)</p>
+                </div>
+                <div class="usage-block">
+                    <h3>History</h3>
+                    <p>The circumflex often marks an S that disappeared centuries ago</p>
+                    <p class="example">"hôpital", from the Latin "hospitale"</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tip Section with Visual Mnemonics -->
+        <div class="tip-section">
+            <div class="section-title">
+                <span>💡</span>
+                Remember them with images
+            </div>
+            
+            <div class="mnemonic-grid">
+                <div class="mnemonic-card circonflexe">
+                    <span class="mnemonic-icon">🎩</span>
+                    <span class="mnemonic-accent">ê</span>
+                    <div class="mnemonic-name">Circonflexe</div>
+                    <div class="mnemonic-visual">A little hat</div>
+                    <div class="mnemonic-rule">Sits on <strong>every</strong> vowel (â, ê, î, ô, û)</div>
+                </div>
+                
+                <div class="mnemonic-card aigu">
+                    <span class="mnemonic-icon">📈</span>
+                    <span class="mnemonic-accent">é</span>
+                    <div class="mnemonic-name">Aigu</div>
+                    <div class="mnemonic-visual">Going up /</div>
+                    <div class="mnemonic-rule">Points up to a <strong>closed</strong> [e]</div>
+                </div>
+                
+                <div class="mnemonic-card grave">
+                    <span class="mnemonic-icon">📉</span>
+                    <span class="mnemonic-accent">è</span>
+                    <div class="mnemonic-name">Grave</div>
+                    <div class="mnemonic-visual">Going down \</div>
+                    <div class="mnemonic-rule">Points down to an <strong>open</strong> [ɛ]</div>
+                </div>
+                
+                <div class="mnemonic-card trema">
+                    <span class="mnemonic-icon">👀</span>
+                    <span class="mnemonic-accent">ï</span>
+                    <div class="mnemonic-name">Tréma</div>
+                    <div class="mnemonic-visual">Two eyes ¨</div>
+                    <div class="mnemonic-rule">They look apart, so the vowels <strong>stay apart</strong></div>
+                </div>
+                
+                <div class="mnemonic-card cedille">
+                    <span class="mnemonic-icon">🪝</span>
+                    <span class="mnemonic-accent">ç</span>
+                    <div class="mnemonic-name">Cédille</div>
+                    <div class="mnemonic-visual">A fish hook ¸</div>
+                    <div class="mnemonic-rule">Hooks the [s] sound before <strong>A, O, U</strong></div>
+                </div>
+            </div>
+
+            <!-- Grammar distinctions -->
+            <div class="grammar-tips">
+                <div class="grammar-tip">
+                    <div class="grammar-tip-header">
+                        <span class="grammar-tip-vs">À vs A</span>
+                    </div>
+                    <p><strong>À</strong> = preposition (to, at, in)<br><strong>A</strong> = the verb avoir</p>
+                    <div class="example-sentence">"Il va <strong>à</strong> Paris, il <strong>a</strong> faim."</div>
+                </div>
+                
+                <div class="grammar-tip">
+                    <div class="grammar-tip-header">
+                        <span class="grammar-tip-vs">Où vs Ou</span>
+                    </div>
+                    <p><strong>Où</strong> = where<br><strong>Ou</strong> = or</p>
+                    <div class="example-sentence">"<strong>Où</strong> vas-tu ? Thé <strong>ou</strong> café ?"</div>
+                </div>
+                
+                <div class="grammar-tip">
+                    <div class="grammar-tip-header">
+                        <span class="grammar-tip-vs">Dû vs Du</span>
+                    </div>
+                    <p><strong>Dû</strong> = past participle of devoir<br><strong>Du</strong> = some</p>
+                    <div class="example-sentence">"J'ai <strong>dû</strong> acheter <strong>du</strong> pain."</div>
+                </div>
+            </div>
+
+            <!-- Steps -->
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <div class="step-title">Find the vowel</div>
+                    <div class="step-desc">Which vowel needs an accent?</div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <div class="step-title">Listen to the sound</div>
+                    <div class="step-desc">Closed [e] or open [ɛ]?</div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <div class="step-title">Check the context</div>
+                    <div class="step-desc">What job does the word do?</div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-num">04</div>
+                    <div class="step-title">Write the accent</div>
+                    <div class="step-desc">Pick the right sign</div>
+                </div>
+            </div>
+
+            <div class="error-box">
+                <strong>⚠️ Common mistake:</strong> writing "Il va a Paris" instead of "Il va <u>à</u> Paris". Quick test: if you can replace the word with "avait", it is the verb avoir and it takes no accent.
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer-badge">Made by FrenchVibes.tw</div>
+            <p class="footer-cta">Want to practise this with a real person? <a href="https://calendar.app.google/LbtdS1yiRzXGRLUc6">Book a free 20 minute chat</a> ☕</p>
+        </div>
+    </div>
+</body>
+</html>
